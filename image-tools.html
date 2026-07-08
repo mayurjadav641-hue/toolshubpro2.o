@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Studio Pro - Premium Offline Image Suite | ToolHub Pro</title>
+    <meta name="description" content="Compress, resize, crop, and convert images instantly inside your browser. Complete offline privacy with zero server uploads and high speed canvas compiling." />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="ToolHub Pro" />
+    <link rel="canonical" href="https://imback4944.github.io/toolhub-pro/image-tools.html" />
+
+    <!-- OpenGraph / Facebook Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Image Studio Pro - Premium Offline Image Suite | ToolHub Pro" />
+    <meta property="og:description" content="Compress, resize, crop, and convert images instantly inside your browser. Complete offline privacy with zero server uploads and high speed canvas compiling." />
+    <meta property="og:image" content="https://imback4944.github.io/toolhub-pro/assets/og-image.jpg" />
+    <meta property="og:url" content="https://imback4944.github.io/toolhub-pro/image-tools.html" />
+    <meta property="og:site_name" content="ToolHub Pro" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Image Studio Pro - Premium Offline Image Suite" />
+    <meta name="twitter:description" content="Compress, resize, crop, and convert images inside your browser with complete offline privacy and fast processing." />
+    <meta name="twitter:image" content="https://imback4944.github.io/toolhub-pro/assets/og-image.jpg" />
+
+    <!-- Favicon and PWA -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22 width=%22100%22 height=%22100%22><rect width=%22100%22 height=%22100%22 rx=%2225%22 fill=%22%232563eb%22/><text y=%2270%22 x=%2225%22 font-family=%22sans-serif%22 font-size=%2260%22 font-weight=%22bold%22 fill=%22white%22>T</text></svg>">
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2563eb" />
+
+    <!-- Performance Optimizations: Font Preconnects -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Space Grotesk', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="image-tools.css" />
+    <!-- Inter, Space Grotesk & JetBrains Mono Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Google AdSense Ready Tag -->
+    <!-- To activate Google AdSense ads, uncomment the script below and replace PUB_ID with your publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+    -->
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans min-h-screen selection:bg-blue-500 selection:text-white transition-colors duration-300 relative overflow-x-hidden">
+    
+    <!-- Background Ambient Glow Blobs -->
+    <div class="absolute top-[-200px] left-[-200px] w-[500px] h-[500px] bg-blue-500/10 dark:bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute top-[40%] right-[-200px] w-[600px] h-[600px] bg-indigo-500/10 dark:bg-purple-600/10 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header id="main-header" class="sticky top-0 z-40 w-full glass-card border-b border-slate-200/50 dark:border-slate-800/50 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-2.5 focus:outline-none group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform duration-300">
+            <span>T</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-lg leading-tight tracking-tight text-slate-900 dark:text-white">
+              ToolHub <span class="bg-gradient-to-r from-blue-500 to-indigo-500 bg-clip-text text-transparent">Pro</span>
+            </span>
+            <span class="text-[10px] text-slate-500 dark:text-slate-400 tracking-wider uppercase font-medium leading-none">Image Studio</span>
+          </div>
+        </a>
+
+        <!-- Navigation Links -->
+        <div class="flex items-center gap-3">
+          <a href="index.html" class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400 flex items-center gap-1.5 transition-colors mr-3">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+            </svg>
+            <span>Back to Home</span>
+          </a>
+
+          <!-- Theme Toggle -->
+          <button id="theme-toggle" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all cursor-pointer" aria-label="Toggle dark mode">
+            <svg id="theme-sun" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+            </svg>
+            <svg id="theme-moon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN INTERACTIVE STUDIO CONTAINER -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 relative z-10">
+      
+      <!-- Studio Header Title -->
+      <div class="mb-6">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 dark:bg-blue-400/10 border border-blue-200/20 dark:border-blue-700/20 text-blue-600 dark:text-blue-400 text-xs font-semibold mb-3">
+          <svg class="w-3.5 h-3.5 text-blue-500 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+          </svg>
+          Secure GPU-Accelerated Canvas Engine
+        </div>
+        <h1 class="font-display font-bold text-3xl sm:text-4xl text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-10 h-10 rounded-xl bg-blue-500/10 dark:bg-blue-400/10 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+            <!-- Image Settings Icon -->
+            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </span>
+          Image Studio Pro <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-linear-to-r from-blue-600 to-indigo-600 text-white select-none">Suite</span>
+        </h1>
+        <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 max-w-2xl">
+          A high-performance offline toolbox. Compress weights, adjust resolutions, crop precise details, and convert image formats locally on your graphics unit. Your files stay private forever.
+        </p>
+      </div>
+
+      <!-- WORKSPACE GRID -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        
+        <!-- Left Side: Interactive Upload Dropzone or Tool Configurations (Lg: col-span-5) -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Dropzone and File Selection -->
+          <div class="glass-card p-6 rounded-3xl border border-slate-200/80 dark:border-slate-800/80 shadow-lg relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-blue-500/5 rounded-full blur-xl pointer-events-none"></div>
+            
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="font-display font-semibold text-base text-slate-900 dark:text-white flex items-center gap-2">
+                <span>1. Upload Source Image</span>
+              </h2>
+              <button id="btn-reset-image" class="hidden text-xs font-semibold text-rose-500 flex items-center gap-1 transition-colors cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-16v1a3 3 0 003 3h10" />
+                </svg>
+                Clear Image
+              </button>
+            </div>
+
+            <!-- Drag & Drop container -->
+            <div id="dropzone" class="border-2 border-dashed border-slate-300 dark:border-slate-800 rounded-2xl p-6 text-center bg-white dark:bg-slate-900/40 cursor-pointer hover:bg-slate-100/50 dark:hover:bg-slate-900/80 hover:border-blue-500/50 dark:hover:border-blue-500/50 transition-all group relative min-h-[160px] flex flex-col items-center justify-center">
+              <input type="file" accept="image/*" id="file-input" class="absolute inset-0 opacity-0 cursor-pointer" />
+              
+              <div class="w-12 h-12 rounded-2xl bg-blue-500/10 dark:bg-blue-400/10 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300 shadow-sm">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+              </div>
+
+              <span class="text-xs font-semibold text-slate-800 dark:text-slate-200 group-hover:text-blue-500 dark:group-hover:text-blue-400 transition-colors">
+                Drag & drop image here
+              </span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 mt-1">
+                or <span class="text-blue-600 dark:text-blue-400 font-semibold underline">browse local drive</span>
+              </span>
+              <span class="text-[9px] text-slate-400 dark:text-slate-500 mt-3 leading-none">
+                PNG, JPEG, WebP, AVIF, BMP or GIF up to 50MB
+              </span>
+            </div>
+            
+            <!-- Uploaded file meta info banner -->
+            <div id="file-meta-banner" class="hidden mt-4 p-3.5 rounded-xl bg-slate-100 dark:bg-slate-900/80 border border-slate-200/50 dark:border-slate-800/50 flex items-center gap-3">
+              <div class="w-8 h-8 rounded-lg bg-blue-500/10 text-blue-500 flex items-center justify-center shrink-0" id="file-meta-icon">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs font-bold text-slate-800 dark:text-slate-200 truncate" id="meta-file-name">file.png</div>
+                <div class="text-[10px] text-slate-400 dark:text-slate-500 font-medium mt-0.5" id="meta-file-size">0.0 MB • 0 x 0 px</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TOOL OPERATION SELECTION TABS -->
+          <div id="settings-card" class="glass-card p-6 rounded-3xl border border-slate-200/80 dark:border-slate-800/80 shadow-lg relative opacity-50 pointer-events-none transition-all duration-300">
+            
+            <h2 class="font-display font-semibold text-base text-slate-900 dark:text-white mb-4">
+              <span>2. Parameter Controls</span>
+            </h2>
+
+            <!-- Tool selector button-tabs grid -->
+            <div class="grid grid-cols-5 gap-1 bg-slate-100 dark:bg-slate-900 p-1 rounded-xl mb-6 border border-slate-200/40 dark:border-slate-800/40">
+              <button data-tool="compress" class="tool-tab-btn active px-1.5 py-2.5 rounded-lg text-[10px] font-bold uppercase tracking-wider transition-all cursor-pointer flex flex-col items-center gap-1 text-blue-600 dark:text-blue-400 bg-white dark:bg-slate-800 shadow-xs">
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+                <span>Compress</span>
+              </button>
+              <button data-tool="resize" class="tool-tab-btn px-1.5 py-2.5 rounded-lg text-[10px] font-bold uppercase tracking-wider transition-all cursor-pointer flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200">
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-5V4m0 0h-4m4 4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5v-4m0 4h-4m4 0l-5-5" />
+                </svg>
+                <span>Resize</span>
+              </button>
+              <button data-tool="crop" class="tool-tab-btn px-1.5 py-2.5 rounded-lg text-[10px] font-bold uppercase tracking-wider transition-all cursor-pointer flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200">
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18V4c0-1.1.9-2 2-2h10m-12 16H2m4 0v4m4-18h10a2 2 0 012 2v10m-2 4h4m-8-4v4" />
+                </svg>
+                <span>Crop</span>
+              </button>
+              <button data-tool="convert" class="tool-tab-btn px-1.5 py-2.5 rounded-lg text-[10px] font-bold uppercase tracking-wider transition-all cursor-pointer flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200">
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                </svg>
+                <span>Convert</span>
+              </button>
+              <button data-tool="bg-remover" class="tool-tab-btn px-1.5 py-2.5 rounded-lg text-[10px] font-bold uppercase tracking-wider transition-all cursor-pointer flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200">
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+                <span>Bg Removal</span>
+              </button>
+            </div>
+
+            <!-- ACTIVE CONFIGURATION PANELS -->
+
+            <!-- 2A. COMPRESSOR PANEL -->
+            <div id="panel-compress" class="tool-config-panel space-y-4">
+              <div class="p-4 rounded-2xl bg-blue-500/5 border border-blue-500/10 text-xs text-blue-600 dark:text-blue-400 flex items-start gap-2 leading-relaxed">
+                <svg class="w-4 h-4 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Adjust the slider to shrink file bytes. Quality compression applies lossy math to JPEGs and WebP formats. Transparent images will maintain alpha channels.</span>
+              </div>
+              
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label class="text-xs font-bold uppercase tracking-wider text-slate-400" id="label-quality">Quality Factor: 80%</label>
+                  <span class="text-[10px] font-bold text-slate-500">Fast Compiling</span>
+                </div>
+                <input type="range" id="input-quality" min="5" max="100" value="80" class="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-blue-500" />
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 pt-2">
+                <label class="flex items-center gap-2 text-xs font-medium text-slate-600 dark:text-slate-400 cursor-pointer">
+                  <input type="checkbox" id="compress-strip-metadata" checked class="rounded border-slate-300 dark:border-slate-800 text-blue-600 focus:ring-blue-500" />
+                  <span>Strip image EXIF logs</span>
+                </label>
+                <label class="flex items-center gap-2 text-xs font-medium text-slate-600 dark:text-slate-400 cursor-pointer">
+                  <input type="checkbox" id="compress-keep-original-type" checked class="rounded border-slate-300 dark:border-slate-800 text-blue-600 focus:ring-blue-500" />
+                  <span>Retain source MIME</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 2B. RESIZER PANEL -->
+            <div id="panel-resize" class="tool-config-panel hidden space-y-4">
+              <div class="grid grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Width (px)</label>
+                  <input type="number" id="resize-width" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs focus:ring-1 focus:ring-blue-500 focus:outline-none" placeholder="e.g. 1920" />
+                </div>
+                <div>
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Height (px)</label>
+                  <input type="number" id="resize-height" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs focus:ring-1 focus:ring-blue-500 focus:outline-none" placeholder="e.g. 1080" />
+                </div>
+              </div>
+
+              <!-- Constraint Settings -->
+              <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800/60 space-y-3">
+                <label class="flex items-center gap-2.5 text-xs font-semibold text-slate-700 dark:text-slate-300 cursor-pointer">
+                  <input type="checkbox" id="resize-aspect-ratio" checked class="rounded border-slate-300 dark:border-slate-800 text-blue-600 focus:ring-blue-500" />
+                  <span>Lock Aspect Ratio</span>
+                </label>
+                
+                <div class="border-t border-slate-100 dark:border-slate-800/40 pt-2.5">
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Scaling Interpolation</label>
+                  <select id="resize-interpolation" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs text-slate-700 dark:text-slate-300 focus:outline-none">
+                    <option value="bilinear">Smooth Bilinear (Standard Photos)</option>
+                    <option value="nearest">Nearest Neighbor (Sharp Vector/Pixels)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2C. CROP PANEL -->
+            <div id="panel-crop" class="tool-config-panel hidden space-y-4">
+              <div class="p-4 rounded-2xl bg-blue-500/5 border border-blue-500/10 text-xs text-blue-600 dark:text-blue-400 flex items-start gap-2 leading-relaxed">
+                <svg class="w-4 h-4 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Select a crop aspect preset or adjust precise dimensions using sliders. Tap crop outline box to center details.</span>
+              </div>
+
+              <!-- Crop Ratio Presets -->
+              <div>
+                <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-2">Aspect Ratio Preset</label>
+                <div class="grid grid-cols-4 gap-2">
+                  <button data-ratio="free" class="crop-ratio-btn active px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-[10px] font-bold text-center hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">Free</button>
+                  <button data-ratio="1" class="crop-ratio-btn px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-[10px] font-bold text-center hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">1:1 Square</button>
+                  <button data-ratio="1.777" class="crop-ratio-btn px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-[10px] font-bold text-center hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">16:9 HD</button>
+                  <button data-ratio="1.333" class="crop-ratio-btn px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-[10px] font-bold text-center hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">4:3 TV</button>
+                </div>
+              </div>
+
+              <!-- Precise sliders controls -->
+              <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800/60 space-y-3">
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[9px] font-bold uppercase tracking-wider text-slate-400 mb-1" id="crop-label-x">Offset X: 0%</label>
+                    <input type="range" id="crop-slider-x" min="0" max="100" value="0" class="w-full h-1 bg-slate-200 dark:bg-slate-800 rounded accent-blue-500 cursor-pointer" />
+                  </div>
+                  <div>
+                    <label class="block text-[9px] font-bold uppercase tracking-wider text-slate-400 mb-1" id="crop-label-y">Offset Y: 0%</label>
+                    <input type="range" id="crop-slider-y" min="0" max="100" value="0" class="w-full h-1 bg-slate-200 dark:bg-slate-800 rounded accent-blue-500 cursor-pointer" />
+                  </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[9px] font-bold uppercase tracking-wider text-slate-400 mb-1" id="crop-label-w">Width: 100%</label>
+                    <input type="range" id="crop-slider-w" min="10" max="100" value="100" class="w-full h-1 bg-slate-200 dark:bg-slate-800 rounded accent-blue-500 cursor-pointer" />
+                  </div>
+                  <div>
+                    <label class="block text-[9px] font-bold uppercase tracking-wider text-slate-400 mb-1" id="crop-label-h">Height: 100%</label>
+                    <input type="range" id="crop-slider-h" min="10" max="100" value="100" class="w-full h-1 bg-slate-200 dark:bg-slate-800 rounded accent-blue-500 cursor-pointer" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2D. CONVERTER PANEL -->
+            <div id="panel-convert" class="tool-config-panel hidden space-y-4">
+              <div>
+                <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Target Encoding Format</label>
+                <select id="convert-format" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs text-slate-700 dark:text-slate-300 focus:outline-none">
+                  <option value="png">PNG (Lossless & Alpha Transparency)</option>
+                  <option value="jpeg">JPEG (Standard High Compatibility)</option>
+                  <option value="webp">WebP (High Speed Compressed)</option>
+                  <option value="bmp">BMP (Raw Bitmap)</option>
+                  <option value="gif">GIF (Single-frame Graphic)</option>
+                </select>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800/60 space-y-2">
+                <div class="text-xs font-bold text-slate-800 dark:text-slate-200">Export Parameters</div>
+                <label class="flex items-center gap-2 text-xs font-medium text-slate-600 dark:text-slate-400 cursor-pointer pt-1">
+                  <input type="checkbox" id="convert-transparency" checked class="rounded border-slate-300 dark:border-slate-800 text-blue-600 focus:ring-blue-500" />
+                  <span>Enable canvas transparency fallback</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 2E. BACKGROUND REMOVER PANEL -->
+            <div id="panel-bg-remover" class="tool-config-panel hidden space-y-4">
+              <div class="p-4 rounded-2xl bg-blue-500/5 border border-blue-500/10 text-xs text-blue-600 dark:text-blue-400 flex items-start gap-2 leading-relaxed">
+                <svg class="w-4 h-4 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Remove a specific color. Click on the preview canvas to sample directly, or pick below.</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Target Color</label>
+                  <div class="flex items-center gap-2">
+                    <input type="color" id="bg-color-key" value="#ffffff" class="w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-800 bg-transparent cursor-pointer" />
+                    <span class="text-xs font-mono text-slate-500" id="bg-color-hex">#ffffff</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Color Tolerance</label>
+                  <input type="range" id="bg-tolerance" min="1" max="150" value="30" class="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-blue-500" />
+                  <div class="flex justify-between text-[10px] text-slate-400 mt-1">
+                    <span>Strict</span>
+                    <span id="label-tolerance">30</span>
+                    <span>Loose</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800/60 space-y-3">
+                <div class="flex justify-between items-center">
+                  <label class="text-xs font-semibold text-slate-700 dark:text-slate-300">Edge Feathering</label>
+                  <span id="label-feather" class="text-[10px] font-bold text-slate-500">1px</span>
+                </div>
+                <input type="range" id="bg-feather" min="0" max="10" value="1" class="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-blue-500" />
+
+                <div class="border-t border-slate-100 dark:border-slate-800/40 pt-2.5">
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Background Fill Replacement</label>
+                  <select id="bg-replace-mode" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs text-slate-700 dark:text-slate-300 focus:outline-none">
+                    <option value="transparent">Transparent Alpha Channel</option>
+                    <option value="solid">Fill Solid Custom Color</option>
+                  </select>
+                </div>
+
+                <div id="bg-fill-color-container" class="hidden border-t border-slate-100 dark:border-slate-800/40 pt-2.5">
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Solid Fill Color</label>
+                  <div class="flex items-center gap-2">
+                    <input type="color" id="bg-fill-color" value="#000000" class="w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-800 bg-transparent cursor-pointer" />
+                    <span class="text-xs font-mono text-slate-500" id="bg-fill-color-hex">#000000</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Side: Interactive Live Canvas Preview, Statistics & Actions (Lg: col-span-7) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="glass-card p-6 rounded-3xl border border-slate-200/80 dark:border-slate-800/80 shadow-lg flex flex-col min-h-[460px] justify-between relative overflow-hidden">
+            
+            <div class="w-full">
+              <!-- Grid Preview Header -->
+              <div class="flex items-center justify-between mb-4 pb-4 border-b border-slate-100 dark:border-slate-800/60">
+                <h2 class="font-display font-semibold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+                  <span>3. Dynamic Interactive Preview</span>
+                  <span id="preview-tag-indicator" class="hidden text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/10 dark:bg-emerald-400/10 text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">Active</span>
+                </h2>
+                
+                <span class="text-xs text-slate-400 dark:text-slate-500 font-medium">GPU-Acceleration Off</span>
+              </div>
+
+              <!-- Interactive Live Canvas Screen View -->
+              <div id="canvas-wrapper-empty" class="flex flex-col items-center justify-center text-center py-20 px-4">
+                <div class="w-14 h-14 rounded-2xl bg-slate-100 dark:bg-slate-900 text-slate-400 dark:text-slate-500 flex items-center justify-center mb-4 border border-slate-200/40 dark:border-slate-800/40">
+                  <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-sm text-slate-800 dark:text-slate-200">No Target Image Uploaded</h3>
+                <p class="text-xs text-slate-400 dark:text-slate-500 max-w-xs mt-1 leading-relaxed">
+                  Provide an image target to configure compiling matrices and initialize dynamic canvas arrays.
+                </p>
+              </div>
+
+              <!-- Interactive Dynamic Canvas Viewport (Hidden initially) -->
+              <div id="canvas-viewport" class="hidden relative w-full flex items-center justify-center bg-slate-100 dark:bg-slate-900/45 border border-slate-200 dark:border-slate-800/80 rounded-2xl p-4 overflow-hidden select-none min-h-[260px] max-h-[380px]">
+                
+                <!-- Cropping helper box overlaid visually over preview -->
+                <div id="crop-overlay-box" class="absolute border-2 border-dashed border-blue-500 bg-blue-500/10 shadow-lg pointer-events-none hidden z-10">
+                  <div class="absolute -top-1.5 -left-1.5 w-3 h-3 bg-blue-500 rounded-full"></div>
+                  <div class="absolute -top-1.5 -right-1.5 w-3 h-3 bg-blue-500 rounded-full"></div>
+                  <div class="absolute -bottom-1.5 -left-1.5 w-3 h-3 bg-blue-500 rounded-full"></div>
+                  <div class="absolute -bottom-1.5 -right-1.5 w-3 h-3 bg-blue-500 rounded-full"></div>
+                </div>
+
+                <!-- Display Canvas element -->
+                <canvas id="preview-canvas" class="max-w-full max-h-[340px] shadow-md object-contain rounded transition-all duration-300"></canvas>
+              </div>
+
+            </div>
+
+            <!-- Workspace Footer, Actions & Ratios Panel -->
+            <div id="canvas-actions-panel" class="hidden mt-6 pt-5 border-t border-slate-100 dark:border-slate-800/60 flex flex-col md:flex-row items-center justify-between gap-4">
+              <!-- Statistics / Compression Weights metrics -->
+              <div class="text-left w-full md:w-auto grid grid-cols-2 gap-4">
+                <div>
+                  <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Output Resolution</div>
+                  <div class="text-sm font-display font-bold text-slate-800 dark:text-white mt-0.5" id="metric-resolution">
+                    0 x 0 px
+                  </div>
+                </div>
+                <div>
+                  <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Estimated Weight</div>
+                  <div class="text-sm font-display font-bold text-slate-800 dark:text-white mt-0.5" id="metric-weight">
+                    0.00 KB <span class="text-emerald-500 font-semibold text-xs ml-1">(0%)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Compile Triggers -->
+              <div class="flex items-center gap-3 w-full md:w-auto shrink-0">
+                <button id="btn-cancel" class="flex-1 md:flex-none px-4.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 font-semibold text-xs hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-rose-500 dark:hover:text-rose-400 transition-all cursor-pointer">
+                  Reset
+                </button>
+                <button id="btn-compile" class="flex-1 md:flex-none px-5 py-2.5 rounded-xl bg-linear-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-semibold text-xs transition-all shadow-md shadow-blue-500/10 hover:scale-[1.02] active:scale-[0.98] cursor-pointer flex items-center justify-center gap-1.5">
+                  <svg class="w-4 h-4 text-white animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                  <span>Compile & Download</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="glass-card border-t border-slate-200/60 dark:border-slate-800/60 relative z-10 py-8 mt-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="text-xs text-slate-500 dark:text-slate-400">
+          &copy; 2026 ToolHub Pro. Direct canvas-to-GPU local compiling execution. No tracking.
+        </div>
+        <div class="flex items-center gap-4 text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-widest">
+          <span>Local Engine: HTML5 Canvas + WebGL</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          <span>100% Secure</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- INTERACTIVE FLOATING UTILITIES -->
+    
+    <!-- Toast Notification Hub -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 pointer-events-none max-w-sm w-full px-4"></div>
+
+    <!-- LOADING / COMPILATION PROGRESS MODAL OVERLAY -->
+    <div id="loader-overlay" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+      <div class="glass-card rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-md shadow-2xl p-8 text-center transform scale-95 opacity-0 transition-all duration-300" id="loader-content">
+        
+        <!-- Premium Radial Loader -->
+        <div class="relative w-24 h-24 mx-auto mb-6 flex items-center justify-center">
+          <div class="absolute inset-0 bg-blue-500/10 rounded-full blur-md"></div>
+          <svg class="w-full h-full rotate-[-90deg]">
+            <circle cx="48" cy="48" r="42" class="stroke-slate-200 dark:stroke-slate-800 fill-none" stroke-width="4" />
+            <circle id="loader-progress-ring" cx="48" cy="48" r="42" class="stroke-blue-500 dark:stroke-blue-400 fill-none transition-all duration-300" stroke-width="5" stroke-dasharray="264" stroke-dashoffset="264" stroke-linecap="round" />
+          </svg>
+          <span id="loader-percent" class="absolute font-display font-bold text-xl text-slate-900 dark:text-white">0%</span>
+        </div>
+
+        <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2" id="loader-title">Allocating Graphic Arrays...</h3>
+        
+        <!-- Live Sandbox Terminal Logs -->
+        <div class="w-full bg-slate-950/90 text-left font-mono text-[10px] text-slate-400 rounded-xl p-4 min-h-[100px] border border-slate-800 overflow-y-auto mb-4 scrollbar-thin scrollbar-thumb-slate-800" id="loader-terminal-logs">
+          <!-- Streamed lines from image processing pipeline -->
+        </div>
+
+        <p class="text-xs text-slate-400 dark:text-slate-500 leading-relaxed font-semibold">
+          Processing and optimizing pixels directly in-browser memory.
+        </p>
+      </div>
+    </div>
+
+    <!-- Core Script loaders -->
+    <script src="image-tools.js"></script>
+  </body>
+</html>

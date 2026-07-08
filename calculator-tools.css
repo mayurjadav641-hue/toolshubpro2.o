@@ -1,0 +1,84 @@
+/* Calculators Suite Pro - Premium CSS Stylings */
+
+/* Glassmorphism card styles */
+.glass-card {
+  backdrop-filter: blur(14px) saturate(190%);
+  -webkit-backdrop-filter: blur(14px) saturate(190%);
+}
+
+.dark .glass-card {
+  background-color: rgba(10, 15, 30, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Active tab state highlights */
+.studio-tab.active {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.25);
+}
+
+.dark .studio-tab.active {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);
+}
+
+.studio-tab:not(.active) {
+  color: #64748b;
+}
+
+.dark .studio-tab:not(.active) {
+  color: #94a3b8;
+}
+
+.studio-tab:not(.active):hover {
+  background-color: rgba(100, 116, 139, 0.05);
+}
+
+.dark .studio-tab:not(.active):hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Custom styling for slider ranges (premium styling matching rest of ToolHub Pro) */
+input[type=range]::-webkit-slider-runnable-track {
+  background: transparent;
+}
+
+input[type=range]::-moz-range-track {
+  background: transparent;
+}
+
+/* General Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Gender Button highlighting */
+.bmi-gender-btn.active {
+  border-color: #3b82f6 !important;
+  background-color: rgba(59, 130, 246, 0.08);
+  color: #3b82f6 !important;
+}
+
+.dark .bmi-gender-btn.active {
+  border-color: #3b82f6 !important;
+  background-color: rgba(59, 130, 246, 0.12);
+  color: #60a5fa !important;
+}

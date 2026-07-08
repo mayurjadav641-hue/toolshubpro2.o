@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculators Suite Pro - Premium Offline Utility Suite | ToolHub Pro</title>
+    <meta name="description" content="Calculate your Body Mass Index (BMI), calculate your exact age down to the second, and solve complex percentage formulas. 100% offline, secure, and instant in-browser." />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="ToolHub Pro" />
+    <link class="canonical" rel="canonical" href="https://imback4944.github.io/toolhub-pro/calculator-tools.html" />
+
+    <!-- OpenGraph / Facebook Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Calculators Suite Pro - Premium Offline Utility Suite | ToolHub Pro" />
+    <meta property="og:description" content="Calculate your Body Mass Index (BMI), calculate your exact age down to the second, and solve complex percentage formulas. 100% offline, secure, and instant in-browser." />
+    <meta property="og:image" content="https://imback4944.github.io/toolhub-pro/assets/og-image.jpg" />
+    <meta property="og:url" content="https://imback4944.github.io/toolhub-pro/calculator-tools.html" />
+    <meta property="og:site_name" content="ToolHub Pro" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Calculators Suite Pro - Premium Offline Utility Suite" />
+    <meta name="twitter:description" content="Calculate your Body Mass Index (BMI), calculate your exact age down to the second, and solve complex percentage formulas in-browser with complete offline privacy." />
+    <meta name="twitter:image" content="https://imback4944.github.io/toolhub-pro/assets/og-image.jpg" />
+
+    <!-- Favicon and PWA -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22 width=%22100%22 height=%22100%22><rect width=%22100%22 height=%22100%22 rx=%2225%22 fill=%22%232563eb%22/><text y=%2270%22 x=%2225%22 font-family=%22sans-serif%22 font-size=%2260%22 font-weight=%22bold%22 fill=%22white%22>T</text></svg>">
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2563eb" />
+
+    <!-- Performance Optimizations: Font Preconnects -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Space Grotesk', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="calculator-tools.css" />
+    <!-- Inter, Space Grotesk & JetBrains Mono Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Google AdSense Ready Tag -->
+    <!-- To activate Google AdSense ads, uncomment the script below and replace PUB_ID with your publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+    -->
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans min-h-screen selection:bg-blue-500 selection:text-white transition-colors duration-300 relative overflow-x-hidden">
+    
+    <!-- Theme setup script to prevent white flash -->
+    <script>
+      const savedTheme = localStorage.getItem('theme') || 'dark';
+      if (savedTheme === 'dark') {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+
+    <!-- Background Ambient Glow Blobs -->
+    <div class="absolute top-[-200px] left-[-200px] w-[500px] h-[500px] bg-blue-500/10 dark:bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute top-[40%] right-[-200px] w-[600px] h-[600px] bg-indigo-500/10 dark:bg-purple-600/10 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header id="main-header" class="sticky top-0 z-40 w-full glass-card border-b border-slate-200/50 dark:border-slate-800/50 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-2.5 focus:outline-none group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform duration-300">
+            <span>T</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-lg leading-tight tracking-tight text-slate-900 dark:text-white">
+              ToolHub <span class="bg-gradient-to-r from-blue-500 to-indigo-500 bg-clip-text text-transparent">Pro</span>
+            </span>
+            <span class="text-[10px] text-slate-500 dark:text-slate-400 tracking-wider uppercase font-medium leading-none">Smart Calculators</span>
+          </div>
+        </a>
+
+        <!-- Navigation Links -->
+        <div class="flex items-center gap-3">
+          <a href="index.html" class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400 flex items-center gap-1.5 transition-colors mr-3">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+            </svg>
+            <span>Back to Home</span>
+          </a>
+
+          <!-- Theme Toggle -->
+          <button id="theme-toggle" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all cursor-pointer" aria-label="Toggle dark mode">
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg id="theme-sun" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg id="theme-moon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 relative z-10">
+      
+      <!-- Studio Intro -->
+      <div class="mb-8 animate-fade-in">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 dark:bg-blue-400/10 border border-blue-200/30 dark:border-blue-700/30 text-blue-600 dark:text-blue-400 text-xs font-semibold mb-3 uppercase tracking-wider">
+          <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+          100% Secure & Local Computation
+        </div>
+        <h1 class="font-display font-bold text-3xl sm:text-4xl text-slate-900 dark:text-white tracking-tight mb-2">
+          Calculators Suite <span class="bg-gradient-to-r from-blue-500 to-indigo-500 bg-clip-text text-transparent">Pro</span>
+        </h1>
+        <p class="text-sm text-slate-600 dark:text-slate-400 max-w-2xl">
+          Instantly evaluate Body Mass Index, calculate detailed multi-format ages with zodiac integrations, and solve advanced percentage ratios instantly with clear mathematical visual step breakdowns.
+        </p>
+      </div>
+
+      <!-- Studio Mode Tabs -->
+      <div class="flex flex-col sm:flex-row gap-1.5 bg-slate-100 dark:bg-slate-900/60 p-1.5 rounded-2xl w-full sm:w-fit border border-slate-200/50 dark:border-slate-800/50 mb-8 font-medium">
+        <button id="tab-bmi-calculator" class="studio-tab flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm transition-all cursor-pointer" data-tab="bmi-calculator">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+          </svg>
+          <span>BMI Calculator</span>
+        </button>
+        <button id="tab-age-calculator" class="studio-tab flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm transition-all cursor-pointer" data-tab="age-calculator">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          <span>Age Calculator</span>
+        </button>
+        <button id="tab-percentage-calculator" class="studio-tab flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm transition-all cursor-pointer" data-tab="percentage-calculator">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h-3a2 2 0 00-2 2v9a2 2 0 002 2h6a2 2 0 002-2V9a2 2 0 00-2-2h-3m3 4h.01M9 16h.01m3-3h.01m-3-3h.01" />
+          </svg>
+          <span>Percentage Calculator</span>
+        </button>
+      </div>
+
+      <!-- ==========================================
+           1. BMI CALCULATOR INTERFACE
+           ========================================== -->
+      <div id="panel-bmi-calculator" class="studio-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Input parameters (Left) -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="glass-card p-6 sm:p-8 rounded-3xl">
+            <h3 class="font-display font-bold text-lg mb-6 flex items-center gap-2 text-slate-900 dark:text-white">
+              <span class="w-1.5 h-6 rounded bg-blue-500"></span>
+              BMI Parameter Inputs
+            </h3>
+
+            <!-- Metric/Imperial Unit Selector -->
+            <div class="flex p-1 bg-slate-100 dark:bg-slate-900 rounded-xl mb-6">
+              <button id="bmi-unit-metric" class="flex-1 py-2 text-xs font-semibold rounded-lg bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 shadow-xs transition-all cursor-pointer">
+                Metric System (cm / kg)
+              </button>
+              <button id="bmi-unit-imperial" class="flex-1 py-2 text-xs font-semibold rounded-lg text-slate-500 dark:text-slate-400 transition-all cursor-pointer">
+                Imperial System (ft-in / lbs)
+              </button>
+            </div>
+
+            <!-- Gender Buttons (Optional, cosmetic detail) -->
+            <div class="mb-6">
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Biological Sex (for context)</label>
+              <div class="grid grid-cols-3 gap-3">
+                <button class="bmi-gender-btn py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:border-blue-500/40 transition-all cursor-pointer active" data-gender="female">
+                  Female
+                </button>
+                <button class="bmi-gender-btn py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:border-blue-500/40 transition-all cursor-pointer" data-gender="male">
+                  Male
+                </button>
+                <button class="bmi-gender-btn py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:border-blue-500/40 transition-all cursor-pointer" data-gender="unspecified">
+                  Other
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-6">
+              <!-- Height Parameter Inputs -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-400">Height</label>
+                  <span id="bmi-height-display" class="font-mono text-sm font-semibold text-blue-500">170 cm</span>
+                </div>
+                
+                <!-- Metric Height Input (shown by default) -->
+                <div id="bmi-height-metric-box" class="space-y-3">
+                  <input type="range" id="bmi-height-range" min="100" max="250" value="170" class="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-blue-500" />
+                  <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5">
+                    <input type="number" id="bmi-height-num" min="100" max="250" value="170" class="w-full bg-transparent focus:outline-none text-sm font-medium font-mono text-slate-800 dark:text-slate-100" />
+                    <span class="absolute right-4 top-2.5 text-xs text-slate-400 font-bold">cm</span>
+                  </div>
+                </div>
+
+                <!-- Imperial Height Input (hidden by default) -->
+                <div id="bmi-height-imperial-box" class="hidden grid grid-cols-2 gap-3">
+                  <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5">
+                    <label class="block text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Feet</label>
+                    <input type="number" id="bmi-height-feet" min="3" max="8" value="5" class="w-full bg-transparent focus:outline-none text-sm font-medium font-mono text-slate-800 dark:text-slate-100" />
+                  </div>
+                  <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5">
+                    <label class="block text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Inches</label>
+                    <input type="number" id="bmi-height-inches" min="0" max="11" value="7" class="w-full bg-transparent focus:outline-none text-sm font-medium font-mono text-slate-800 dark:text-slate-100" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Weight Parameter Inputs -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-400">Weight</label>
+                  <span id="bmi-weight-display" class="font-mono text-sm font-semibold text-blue-500">65 kg</span>
+                </div>
+
+                <div class="space-y-3">
+                  <input type="range" id="bmi-weight-range" min="30" max="200" value="65" class="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-blue-500" />
+                  <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5">
+                    <input type="number" id="bmi-weight-num" min="10" max="500" value="65" class="w-full bg-transparent focus:outline-none text-sm font-medium font-mono text-slate-800 dark:text-slate-100" />
+                    <span id="bmi-weight-unit-label" class="absolute right-4 top-2.5 text-xs text-slate-400 font-bold">kg</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action buttons -->
+            <button id="bmi-btn-reset" class="w-full mt-6 py-3 rounded-xl border border-dashed border-slate-200 dark:border-slate-800 text-slate-500 hover:text-rose-500 dark:text-slate-400 hover:border-rose-500/30 text-xs font-semibold hover:bg-rose-500/5 transition-all cursor-pointer">
+              Reset Parameters to Default
+            </button>
+          </div>
+        </div>
+
+        <!-- Output Evaluation (Right) -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="glass-card p-6 sm:p-8 rounded-3xl min-h-[460px] flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-6 block">Your Diagnostic Analysis</span>
+              
+              <!-- Result Score & Level Badge -->
+              <div class="flex flex-col sm:flex-row items-center gap-6 bg-slate-100/50 dark:bg-slate-900/35 p-6 rounded-2xl border border-slate-100 dark:border-slate-900/60 mb-6">
+                <div class="w-24 h-24 rounded-full bg-blue-500/10 dark:bg-blue-500/5 text-blue-600 dark:text-blue-400 border border-blue-500/20 flex flex-col items-center justify-center shrink-0">
+                  <span id="bmi-score-val" class="text-3xl font-display font-extrabold">22.5</span>
+                  <span class="text-[10px] font-bold uppercase text-slate-400 mt-0.5">BMI Index</span>
+                </div>
+                <div class="text-center sm:text-left space-y-1">
+                  <span id="bmi-category-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/10">
+                    Normal Weight
+                  </span>
+                  <p id="bmi-brief-summary" class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed pt-1">
+                    Your body mass index is in the healthy range. Keep up the balanced diet and active lifestyle!
+                  </p>
+                </div>
+              </div>
+
+              <!-- Graphic Thermometer Gauge slider -->
+              <div class="mb-6 space-y-2">
+                <div class="flex justify-between text-[10px] font-bold uppercase tracking-wider text-slate-400 px-1">
+                  <span>18.5</span>
+                  <span>25.0</span>
+                  <span>30.0</span>
+                </div>
+                
+                <!-- Colored Thermometer Gauge track -->
+                <div class="relative h-4 rounded-full overflow-hidden flex shadow-inner">
+                  <!-- Underweight -->
+                  <div class="h-full w-[25%] bg-blue-400" title="Underweight (< 18.5)"></div>
+                  <!-- Normal Weight -->
+                  <div class="h-full w-[25%] bg-emerald-400" title="Normal Weight (18.5 - 24.9)"></div>
+                  <!-- Overweight -->
+                  <div class="h-full w-[17%] bg-amber-400" title="Overweight (25.0 - 29.9)"></div>
+                  <!-- Obese -->
+                  <div class="h-full w-[33%] bg-rose-500" title="Obese (>= 30.0)"></div>
+
+                  <!-- Floating Needle Cursor Indicator -->
+                  <div id="bmi-gauge-needle" class="absolute top-0 bottom-0 w-1.5 bg-slate-900 dark:bg-white border-x border-white dark:border-slate-900 transition-all duration-300" style="left: 45%;"></div>
+                </div>
+
+                <div class="grid grid-cols-4 gap-1 text-[9px] font-semibold text-slate-400 text-center pt-1.5">
+                  <span class="text-blue-500">Underweight</span>
+                  <span class="text-emerald-500">Normal</span>
+                  <span class="text-amber-500">Overweight</span>
+                  <span class="text-rose-500">Obese</span>
+                </div>
+              </div>
+
+              <!-- Health range report statistics -->
+              <div class="space-y-3.5 border-t border-slate-100/60 dark:border-slate-800/40 pt-5">
+                <div class="flex justify-between items-center text-xs">
+                  <span class="font-medium text-slate-500 dark:text-slate-400">Healthy Weight Range for your height:</span>
+                  <span id="bmi-healthy-range-val" class="font-bold text-slate-800 dark:text-slate-100 font-mono">53.5 kg - 72.2 kg</span>
+                </div>
+                <div class="flex justify-between items-center text-xs">
+                  <span class="font-medium text-slate-500 dark:text-slate-400">Ponderal Index:</span>
+                  <span id="bmi-ponderal-val" class="font-bold text-slate-800 dark:text-slate-100 font-mono">13.0 kg/m³</span>
+                </div>
+                <div class="flex justify-between items-center text-xs">
+                  <span class="font-medium text-slate-500 dark:text-slate-400">Body Surface Area (DuBois formula):</span>
+                  <span id="bmi-bsa-val" class="font-bold text-slate-800 dark:text-slate-100 font-mono">1.75 m²</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Weight Advice / Info Alert Box -->
+            <div class="mt-6 p-4 rounded-xl border border-blue-500/10 bg-blue-500/5 text-blue-600 dark:text-blue-400 flex gap-3 text-xs leading-relaxed">
+              <svg class="w-5 h-5 shrink-0 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <div>
+                <span class="font-semibold block mb-0.5">Clinical Disclaimer:</span>
+                BMI is a convenient statistical rule of thumb for general body type categorization, but does not measure body fat percentage or muscle mass directly. Consult a health professional for clinical diagnosis.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==========================================
+           2. AGE CALCULATOR INTERFACE
+           ========================================== -->
+      <div id="panel-age-calculator" class="studio-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Date Inputs (Left) -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="glass-card p-6 sm:p-8 rounded-3xl">
+            <h3 class="font-display font-bold text-lg mb-6 flex items-center gap-2 text-slate-900 dark:text-white">
+              <span class="w-1.5 h-6 rounded bg-blue-500"></span>
+              Date Criteria Selection
+            </h3>
+
+            <div class="space-y-5">
+              <!-- Date of Birth selection -->
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Date of Birth</label>
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5 flex items-center justify-between">
+                  <input type="date" id="age-birthdate" class="w-full bg-transparent focus:outline-none text-sm font-semibold font-mono text-slate-800 dark:text-slate-100" value="1995-06-15" />
+                </div>
+              </div>
+
+              <!-- Time of Birth Toggle & Input -->
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-400">Include Exact Birth Time</label>
+                  <label class="relative inline-flex items-center cursor-pointer select-none">
+                    <input type="checkbox" id="age-time-toggle" class="sr-only peer" />
+                    <div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full dark:bg-slate-800 peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all dark:border-slate-600 peer-checked:bg-blue-600"></div>
+                  </label>
+                </div>
+                <div id="age-time-input-container" class="hidden relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5">
+                  <input type="time" id="age-birthtime" class="w-full bg-transparent focus:outline-none text-sm font-semibold font-mono text-slate-800 dark:text-slate-100" value="08:30" />
+                </div>
+              </div>
+
+              <!-- Compare Date selection (defaults to Today) -->
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Calculate Age At (Target Date)</label>
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3.5 py-2.5 flex items-center justify-between">
+                  <input type="date" id="age-targetdate" class="w-full bg-transparent focus:outline-none text-sm font-semibold font-mono text-slate-800 dark:text-slate-100" />
+                </div>
+                <button id="age-btn-set-today" class="mt-2 text-[11px] font-bold text-blue-500 hover:text-blue-400 flex items-center gap-1 cursor-pointer">
+                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                  Reset Target to Current Time
+                </button>
+              </div>
+            </div>
+
+            <!-- Calendar Fun Facts Summary Panel -->
+            <div class="mt-6 border-t border-slate-100/60 dark:border-slate-800/40 pt-5 space-y-4">
+              <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Historical Context</h4>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="p-3.5 rounded-2xl bg-slate-100/50 dark:bg-slate-900/35 border border-slate-100 dark:border-slate-900/60">
+                  <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Birth Day of Week</div>
+                  <div id="age-birth-day-name" class="text-xs font-bold text-slate-800 dark:text-slate-200 font-sans">Thursday</div>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-slate-100/50 dark:bg-slate-900/35 border border-slate-100 dark:border-slate-900/60">
+                  <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Leap Year Baby?</div>
+                  <div id="age-is-leap" class="text-xs font-bold text-slate-800 dark:text-slate-200 font-sans">No</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Detailed Outputs & Countdown (Right) -->
+        <div class="lg:col-span-7 space-y-6">
+          
+          <!-- Large exact summary card -->
+          <div class="glass-card p-6 sm:p-8 rounded-3xl text-center sm:text-left flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div class="space-y-1">
+              <span class="text-xs font-bold uppercase tracking-widest text-slate-400 block mb-1">Exact Age Evaluation</span>
+              <h2 id="age-large-summary" class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white tracking-tight leading-tight">
+                31 Years, 0 Months, and 21 Days
+              </h2>
+              <p id="age-sub-details" class="text-xs text-slate-500 dark:text-slate-400 font-mono">
+                Or precisely 11,344 days total.
+              </p>
+            </div>
+            
+            <!-- Birthday cake SVG / badge -->
+            <div class="w-16 h-16 rounded-2xl bg-blue-500/10 dark:bg-blue-400/5 text-blue-500 flex items-center justify-center shrink-0 border border-blue-500/20 self-center">
+              <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-6v6m3-3v3M9 11h.01M12 11h.01M15 11h.01M12 12a3 3 0 00-3-3H9v6h6V9h-3v3z" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Birthday countdown clock -->
+          <div class="glass-card p-6 rounded-3xl border border-indigo-500/10 dark:border-indigo-500/10 bg-linear-to-tr from-indigo-500/5 to-transparent">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-indigo-500 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 bg-indigo-500 rounded-full animate-ping"></span>
+                Next Birthday Countdown
+              </span>
+              <span id="age-next-bday-date" class="text-xs font-semibold text-slate-500 dark:text-slate-400 font-mono">June 15, 2027</span>
+            </div>
+
+            <!-- Countdown Timer Grid -->
+            <div class="grid grid-cols-4 gap-2.5 text-center">
+              <div class="p-3 rounded-2xl bg-slate-100/50 dark:bg-slate-900/35 border border-slate-100 dark:border-slate-900/60">
+                <div id="age-clock-days" class="text-lg sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">343</div>
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Days</div>
+              </div>
+              <div class="p-3 rounded-2xl bg-slate-100/50 dark:bg-slate-900/35 border border-slate-100 dark:border-slate-900/60">
+                <div id="age-clock-hours" class="text-lg sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">15</div>
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Hours</div>
+              </div>
+              <div class="p-3 rounded-2xl bg-slate-100/50 dark:bg-slate-900/35 border border-slate-100 dark:border-slate-900/60">
+                <div id="age-clock-minutes" class="text-lg sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">52</div>
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Mins</div>
+              </div>
+              <div class="p-3 rounded-2xl bg-slate-100/50 dark:bg-slate-900/35 border border-slate-100 dark:border-slate-900/60">
+                <div id="age-clock-seconds" class="text-lg sm:text-2xl font-bold font-mono text-slate-900 dark:text-white">09</div>
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Secs</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exact duration grid -->
+          <div class="glass-card p-6 sm:p-8 rounded-3xl space-y-5">
+            <h4 class="text-xs font-bold uppercase tracking-widest text-slate-400">Chronological Lifetime breakdown</h4>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3.5">
+              <div class="p-4 rounded-2xl border border-slate-100 dark:border-slate-900/60 bg-slate-50/50 dark:bg-slate-900/20 text-center">
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-1">Total Months</div>
+                <div id="age-stat-months" class="text-sm font-semibold font-mono text-slate-800 dark:text-slate-100">372</div>
+              </div>
+              <div class="p-4 rounded-2xl border border-slate-100 dark:border-slate-900/60 bg-slate-50/50 dark:bg-slate-900/20 text-center">
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-1">Total Weeks</div>
+                <div id="age-stat-weeks" class="text-sm font-semibold font-mono text-slate-800 dark:text-slate-100">1,620</div>
+              </div>
+              <div class="p-4 rounded-2xl border border-slate-100 dark:border-slate-900/60 bg-slate-50/50 dark:bg-slate-900/20 text-center">
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-1">Total Days</div>
+                <div id="age-stat-days" class="text-sm font-semibold font-mono text-slate-800 dark:text-slate-100">11,344</div>
+              </div>
+              <div class="p-4 rounded-2xl border border-slate-100 dark:border-slate-900/60 bg-slate-50/50 dark:bg-slate-900/20 text-center">
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-1">Total Hours</div>
+                <div id="age-stat-hours" class="text-sm font-semibold font-mono text-slate-800 dark:text-slate-100">272,256</div>
+              </div>
+              <div class="p-4 rounded-2xl border border-slate-100 dark:border-slate-900/60 bg-slate-50/50 dark:bg-slate-900/20 text-center">
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-1">Total Minutes</div>
+                <div id="age-stat-minutes" class="text-sm font-semibold font-mono text-slate-800 dark:text-slate-100">16,335,360</div>
+              </div>
+              <div class="p-4 rounded-2xl border border-slate-100 dark:border-slate-900/60 bg-slate-50/50 dark:bg-slate-900/20 text-center">
+                <div class="text-[9px] font-bold text-slate-400 uppercase tracking-wider mb-1">Total Seconds</div>
+                <div id="age-stat-seconds" class="text-sm font-semibold font-mono text-slate-800 dark:text-slate-100">980,121,600</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zodiac Integrations (Western & Chinese) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Western Zodiac -->
+            <div class="glass-card p-6 rounded-3xl border border-blue-500/10 dark:border-blue-500/10 bg-gradient-to-tr from-blue-500/5 to-transparent flex gap-4">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/15 flex items-center justify-center shrink-0 text-blue-500">
+                <!-- Star icon -->
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                </svg>
+              </div>
+              <div class="space-y-1">
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-widest">Western Zodiac Sign</span>
+                <div id="age-zodiac-western" class="text-base font-bold text-slate-800 dark:text-slate-100">Gemini</div>
+                <p id="age-zodiac-western-desc" class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed pt-0.5">
+                  Versatile, expressive, and highly intellectual. Rule Planet: Mercury. Element: Air.
+                </p>
+              </div>
+            </div>
+
+            <!-- Chinese Zodiac -->
+            <div class="glass-card p-6 rounded-3xl border border-red-500/10 dark:border-red-500/10 bg-gradient-to-tr from-red-500/5 to-transparent flex gap-4">
+              <div class="w-12 h-12 rounded-xl bg-red-500/15 flex items-center justify-center shrink-0 text-red-500">
+                <!-- Dragon / Animal icon -->
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707" />
+                </svg>
+              </div>
+              <div class="space-y-1">
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-widest">Chinese Zodiac Sign</span>
+                <div id="age-zodiac-chinese" class="text-base font-bold text-slate-800 dark:text-slate-100">Pig (Wood Element)</div>
+                <p id="age-zodiac-chinese-desc" class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed pt-0.5">
+                  Honest, compassionate, and generous. Appreciates beauty, peace, and loyal relationships.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==========================================
+           3. PERCENTAGE CALCULATOR INTERFACE
+           ========================================== -->
+      <div id="panel-percentage-calculator" class="studio-panel hidden space-y-6">
+        
+        <!-- Grid of 5 percentage card modes -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Mode 1: What is X% of Y? -->
+          <div class="glass-card p-6 rounded-3xl flex flex-col justify-between hover:border-blue-500/20 transition-all">
+            <div>
+              <div class="flex items-center gap-2 mb-4">
+                <div class="w-7 h-7 rounded-lg bg-blue-500/10 text-blue-500 flex items-center justify-center text-xs font-bold">1</div>
+                <h4 class="font-display font-bold text-sm text-slate-800 dark:text-white">Evaluate Percentage of Value</h4>
+              </div>
+              <p class="text-[11px] text-slate-400 mb-4 leading-normal">Solve: What is <span class="font-bold text-slate-600 dark:text-slate-300">X%</span> of <span class="font-bold text-slate-600 dark:text-slate-300">Y</span>?</p>
+              
+              <!-- Inputs row -->
+              <div class="grid grid-cols-2 gap-3 mb-4">
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">X (Percent)</label>
+                  <input type="number" id="pct-1-x" value="20" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+                  <span class="absolute right-3 top-4 text-xs font-bold text-slate-400">%</span>
+                </div>
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Y (Of Value)</label>
+                  <input type="number" id="pct-1-y" value="150" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Outcome result box -->
+            <div class="mt-4 pt-4 border-t border-slate-100/60 dark:border-slate-800/40 space-y-2">
+              <div class="flex justify-between items-center text-xs">
+                <span class="font-medium text-slate-500">Result Outcome:</span>
+                <span id="pct-1-result" class="font-bold text-blue-500 font-mono">30</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-100/50 dark:bg-slate-900/35 text-[10px] text-slate-400 font-mono leading-relaxed">
+                Formula: <span id="pct-1-step" class="text-slate-600 dark:text-slate-300">(20 / 100) * 150 = 30</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mode 2: X is what percent of Y? -->
+          <div class="glass-card p-6 rounded-3xl flex flex-col justify-between hover:border-blue-500/20 transition-all">
+            <div>
+              <div class="flex items-center gap-2 mb-4">
+                <div class="w-7 h-7 rounded-lg bg-blue-500/10 text-blue-500 flex items-center justify-center text-xs font-bold">2</div>
+                <h4 class="font-display font-bold text-sm text-slate-800 dark:text-white">Determine Ratio Percentage</h4>
+              </div>
+              <p class="text-[11px] text-slate-400 mb-4 leading-normal">Solve: <span class="font-bold text-slate-600 dark:text-slate-300">X</span> is what percent of <span class="font-bold text-slate-600 dark:text-slate-300">Y</span>?</p>
+              
+              <!-- Inputs row -->
+              <div class="grid grid-cols-2 gap-3 mb-4">
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">X (Value)</label>
+                  <input type="number" id="pct-2-x" value="25" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+                </div>
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Y (Of Total)</label>
+                  <input type="number" id="pct-2-y" value="200" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Outcome result box -->
+            <div class="mt-4 pt-4 border-t border-slate-100/60 dark:border-slate-800/40 space-y-2">
+              <div class="flex justify-between items-center text-xs">
+                <span class="font-medium text-slate-500">Result Ratio:</span>
+                <span id="pct-2-result" class="font-bold text-blue-500 font-mono">12.5%</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-100/50 dark:bg-slate-900/35 text-[10px] text-slate-400 font-mono leading-relaxed">
+                Formula: <span id="pct-2-step" class="text-slate-600 dark:text-slate-300">(25 / 200) * 100 = 12.5%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mode 3: Percentage Change from X to Y -->
+          <div class="glass-card p-6 rounded-3xl flex flex-col justify-between hover:border-blue-500/20 transition-all">
+            <div>
+              <div class="flex items-center gap-2 mb-4">
+                <div class="w-7 h-7 rounded-lg bg-blue-500/10 text-blue-500 flex items-center justify-center text-xs font-bold">3</div>
+                <h4 class="font-display font-bold text-sm text-slate-800 dark:text-white">Percentage Increase / Decrease</h4>
+              </div>
+              <p class="text-[11px] text-slate-400 mb-4 leading-normal">Solve: What is the percentage change from <span class="font-bold text-slate-600 dark:text-slate-300">X</span> to <span class="font-bold text-slate-600 dark:text-slate-300">Y</span>?</p>
+              
+              <!-- Inputs row -->
+              <div class="grid grid-cols-2 gap-3 mb-4">
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">X (Initial Value)</label>
+                  <input type="number" id="pct-3-x" value="50" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+                </div>
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Y (New Value)</label>
+                  <input type="number" id="pct-3-y" value="80" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Outcome result box -->
+            <div class="mt-4 pt-4 border-t border-slate-100/60 dark:border-slate-800/40 space-y-2">
+              <div class="flex justify-between items-center text-xs">
+                <span class="font-medium text-slate-500">Change Outcome:</span>
+                <span id="pct-3-result" class="font-bold text-emerald-500 font-mono">+60% (Increase)</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-100/50 dark:bg-slate-900/35 text-[10px] text-slate-400 font-mono leading-relaxed">
+                Formula: <span id="pct-3-step" class="text-slate-600 dark:text-slate-300">((80 - 50) / 50) * 100 = 60%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mode 4: Add/Subtract X% from Y -->
+          <div class="glass-card p-6 rounded-3xl flex flex-col justify-between hover:border-blue-500/20 transition-all">
+            <div>
+              <div class="flex items-center gap-2 mb-4">
+                <div class="w-7 h-7 rounded-lg bg-blue-500/10 text-blue-500 flex items-center justify-center text-xs font-bold">4</div>
+                <h4 class="font-display font-bold text-sm text-slate-800 dark:text-white">Add or Subtract Percentage</h4>
+              </div>
+              <p class="text-[11px] text-slate-400 mb-4 leading-normal">Solve: Add or Subtract <span class="font-bold text-slate-600 dark:text-slate-300">X%</span> from/to <span class="font-bold text-slate-600 dark:text-slate-300">Y</span>.</p>
+              
+              <!-- Inputs row -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5 col-span-1">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Operation</label>
+                  <select id="pct-4-op" class="w-full bg-transparent focus:outline-none text-xs font-semibold">
+                    <option value="add">Add (+)</option>
+                    <option value="sub">Subtract (-)</option>
+                  </select>
+                </div>
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5 col-span-1">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">X (Percent)</label>
+                  <input type="number" id="pct-4-x" value="15" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+                </div>
+                <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-1.5 col-span-1">
+                  <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Y (Base Value)</label>
+                  <input type="number" id="pct-4-y" value="200" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Outcome result box -->
+            <div class="mt-4 pt-4 border-t border-slate-100/60 dark:border-slate-800/40 space-y-2">
+              <div class="flex justify-between items-center text-xs">
+                <span class="font-medium text-slate-500">Result Output:</span>
+                <span id="pct-4-result" class="font-bold text-blue-500 font-mono">230</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-100/50 dark:bg-slate-900/35 text-[10px] text-slate-400 font-mono leading-relaxed">
+                Formula: <span id="pct-4-step" class="text-slate-600 dark:text-slate-300">200 + (15 / 100 * 200) = 230</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mode 5: Value X is Y% of what? (Centered large banner card) -->
+        <div class="glass-card p-6 sm:p-8 rounded-3xl max-w-3xl mx-auto hover:border-blue-500/20 transition-all">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-7 h-7 rounded-lg bg-blue-500/10 text-blue-500 flex items-center justify-center text-xs font-bold">5</div>
+            <h4 class="font-display font-bold text-sm text-slate-800 dark:text-white">Determine Base Value from Percentage</h4>
+          </div>
+          <p class="text-[11px] text-slate-400 mb-4 leading-normal">Solve: Value <span class="font-bold text-slate-600 dark:text-slate-300">X</span> is <span class="font-bold text-slate-600 dark:text-slate-300">Y%</span> of what entire total base value?</p>
+          
+          <!-- Inputs row -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+            <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-2.5">
+              <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">X (Determined Value)</label>
+              <input type="number" id="pct-5-x" value="45" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+            </div>
+            <div class="relative rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-2.5">
+              <label class="block text-[8px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">Y (Known Percent)</label>
+              <input type="number" id="pct-5-y" value="15" class="w-full bg-transparent focus:outline-none text-xs font-semibold font-mono" />
+              <span class="absolute right-4 top-4 text-xs font-bold text-slate-400">%</span>
+            </div>
+          </div>
+
+          <!-- Outcome result box -->
+          <div class="mt-4 pt-4 border-t border-slate-100/60 dark:border-slate-800/40 space-y-2">
+            <div class="flex justify-between items-center text-xs">
+              <span class="font-medium text-slate-500">Total Base Value:</span>
+              <span id="pct-5-result" class="font-bold text-blue-500 font-mono">300</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-100/50 dark:bg-slate-900/35 text-[10px] text-slate-400 font-mono leading-relaxed">
+              Formula: <span id="pct-5-step" class="text-slate-600 dark:text-slate-300">45 / (15 / 100) = 300</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="glass-card border-t border-slate-200/60 dark:border-slate-800/60 relative z-10 py-8 mt-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="text-xs text-slate-500 dark:text-slate-400">
+          &copy; 2026 ToolHub Pro. Complete local browser sandbox execution. No tracking.
+        </div>
+        <div class="flex items-center gap-4 text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-widest">
+          <span>Local Engine: Mathematical V3</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          <span>100% Secure</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Global Floating Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 max-w-sm pointer-events-none"></div>
+
+    <!-- Core Interactive JavaScript -->
+    <script src="calculator-tools.js"></script>
+  </body>
+</html>

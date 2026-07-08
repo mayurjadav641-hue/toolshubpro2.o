@@ -1,0 +1,121 @@
+/* QR & Barcode Studio Pro - Premium CSS Stylings */
+
+/* Custom premium scrollbars */
+#scan-history-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+#scan-history-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dark #scan-history-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+#scan-history-list::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 999px;
+}
+
+/* Glassmorphism card styles */
+.glass-card {
+  backdrop-filter: blur(14px) saturate(190%);
+  -webkit-backdrop-filter: blur(14px) saturate(190%);
+}
+
+.dark .glass-card {
+  background-color: rgba(10, 15, 30, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Active tab state highlights */
+.studio-tab.active {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.25);
+}
+
+.dark .studio-tab.active {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);
+}
+
+.studio-tab:not(.active) {
+  color: #64748b;
+}
+
+.dark .studio-tab:not(.active) {
+  color: #94a3b8;
+}
+
+.studio-tab:not(.active):hover {
+  background-color: rgba(100, 116, 139, 0.05);
+}
+
+.dark .studio-tab:not(.active):hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Sub-type button active highlight */
+.qr-type-btn.active {
+  border-color: #3b82f6 !important;
+  background-color: rgba(59, 130, 246, 0.08);
+  color: #3b82f6 !important;
+}
+
+.qr-logo-btn.active {
+  border-color: #3b82f6 !important;
+  background-color: rgba(59, 130, 246, 0.08);
+  color: #3b82f6 !important;
+}
+
+/* Animated scanner line effect */
+@keyframes scannerBeamAnim {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+.animate-scanner-beam {
+  animation: scannerBeamAnim 2.5s infinite linear;
+}
+
+/* Drag & Drop Hover States */
+.drag-over-dropzone {
+  border-color: #10b981 !important;
+  background-color: rgba(16, 185, 129, 0.08) !important;
+  transform: scale(1.02);
+}
+
+/* Subtle Pulsing glow border */
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(59, 130, 246, 0.25);
+  }
+}
+
+.glow-active {
+  animation: glowPulse 2s infinite ease-in-out;
+}

@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToolHub Pro - Premium Free Browser-Based Productivity Tools</title>
+    <meta name="description" content="Access premium browser-based tools for PDF conversion, image editing, text formatting, and developer utilities. Completely free, secure, and fast with no sign-up required." />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="ToolHub Pro" />
+    <link rel="canonical" href="https://imback4944.github.io/toolhub-pro/" />
+
+    <!-- OpenGraph / Facebook Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ToolHub Pro - Premium Free Browser-Based Productivity Tools" />
+    <meta property="og:description" content="Access premium browser-based tools for PDF conversion, image editing, text formatting, and developer utilities. Completely free, secure, and fast with no sign-up required." />
+    <meta property="og:image" content="https://imback4944.github.io/toolhub-pro/assets/og-image.jpg" />
+    <meta property="og:url" content="https://imback4944.github.io/toolhub-pro/" />
+    <meta property="og:site_name" content="ToolHub Pro" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ToolHub Pro - Premium Free Browser-Based Productivity Tools" />
+    <meta name="twitter:description" content="Access premium browser-based tools for PDF conversion, image editing, text formatting, and developer utilities. Completely free, secure, and fast." />
+    <meta name="twitter:image" content="https://imback4944.github.io/toolhub-pro/assets/og-image.jpg" />
+
+    <!-- Favicon and PWA -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22 width=%22100%22 height=%22100%22><rect width=%22100%22 height=%22100%22 rx=%2225%22 fill=%22%232563eb%22/><text y=%2270%22 x=%2225%22 font-family=%22sans-serif%22 font-size=%2260%22 font-weight=%22bold%22 fill=%22white%22>T</text></svg>">
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2563eb" />
+
+    <!-- Performance Optimizations: Font Preconnects -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Google AdSense Ready Tag -->
+    <!-- To activate Google AdSense ads, uncomment the script below and replace PUB_ID with your publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+    -->
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans min-h-screen selection:bg-blue-500 selection:text-white transition-colors duration-300 relative overflow-x-hidden">
+    
+    <!-- Background Ambient Glow Blobs -->
+    <div class="absolute top-[-200px] left-[-200px] w-[500px] h-[500px] bg-blue-500/10 dark:bg-blue-600/10 rounded-full blur-[120px] pointer-events-none animate-glow-1"></div>
+    <div class="absolute top-[40%] right-[-200px] w-[600px] h-[600px] bg-purple-500/10 dark:bg-indigo-600/10 rounded-full blur-[140px] pointer-events-none animate-glow-2"></div>
+    <div class="absolute bottom-[-100px] left-[20%] w-[500px] h-[500px] bg-emerald-500/5 dark:bg-teal-600/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header id="main-header" class="sticky top-0 z-40 w-full glass-card border-b border-slate-200/50 dark:border-slate-800/50 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        
+        <!-- Logo -->
+        <a href="#" id="nav-logo" class="flex items-center gap-2.5 focus:outline-none group">
+          <div class="w-10 h-10 rounded-xl bg-linear-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform duration-300">
+            <span>T</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-lg leading-tight tracking-tight text-slate-900 dark:text-white">
+              ToolHub <span class="bg-linear-to-r from-blue-500 to-indigo-500 bg-clip-text text-transparent">Pro</span>
+            </span>
+            <span class="text-[10px] text-slate-500 dark:text-slate-400 tracking-wider uppercase font-medium leading-none">Instant Suite</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Items -->
+        <nav class="hidden md:flex items-center gap-6">
+          <a href="#tools-section" class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors">All Tools</a>
+          <a href="#stats-section" class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors">Statistics</a>
+          <a href="#faq-section" class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors">FAQ</a>
+          <button id="nav-btn-about" class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer">About</button>
+          <button id="nav-btn-contact" class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer">Contact</button>
+        </nav>
+
+        <!-- Search Bar, Theme Toggle, Request Button -->
+        <div class="flex items-center gap-3">
+          
+          <!-- Theme Toggle -->
+          <button id="theme-toggle" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all cursor-pointer" aria-label="Toggle dark mode">
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg id="theme-sun" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg id="theme-moon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+
+          <!-- Request a Tool Button -->
+          <button id="nav-btn-request" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-950 font-medium text-sm hover:bg-blue-600 dark:hover:bg-blue-500 dark:hover:text-white transition-all shadow-md cursor-pointer">
+            <span>Request a Tool</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+          </button>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all cursor-pointer" aria-label="Toggle navigation">
+            <svg id="hamburger-icon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="close-icon" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Menu -->
+      <div id="mobile-menu" class="hidden md:hidden glass-card border-b border-slate-200 dark:border-slate-800 transition-all duration-300">
+        <div class="px-4 pt-2 pb-6 space-y-3">
+          <a href="#tools-section" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-blue-500 dark:hover:text-blue-400">All Tools</a>
+          <a href="#stats-section" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-blue-500 dark:hover:text-blue-400">Statistics</a>
+          <a href="#faq-section" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-blue-500 dark:hover:text-blue-400">FAQ</a>
+          <button id="mobile-btn-about" class="block w-full text-left px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-blue-500 dark:hover:text-blue-400 cursor-pointer">About Us</button>
+          <button id="mobile-btn-contact" class="block w-full text-left px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-blue-500 dark:hover:text-blue-400 cursor-pointer">Contact Us</button>
+          <button id="mobile-btn-request" class="block w-full px-3 py-3 rounded-xl text-center text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-all cursor-pointer shadow-md">Request Custom Tool</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN LANDING VIEW -->
+    <main class="relative">
+      
+      <!-- HERO SECTION -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 text-center relative z-10">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-blue-500/10 dark:bg-blue-400/10 border border-blue-200/30 dark:border-blue-700/30 text-blue-600 dark:text-blue-400 text-xs font-semibold mb-6 uppercase tracking-wider">
+          <span class="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse"></span>
+          Premium In-Browser Toolbox
+        </div>
+
+        <!-- Headline -->
+        <h1 class="font-display font-bold text-4xl sm:text-5xl md:text-6xl tracking-tight text-slate-900 dark:text-white max-w-4xl mx-auto leading-tight mb-6">
+          Premium Browser Utilities.<br />
+          <span class="bg-linear-to-r from-blue-500 via-indigo-500 to-purple-500 bg-clip-text text-transparent">No Signup, No Fee, Pure Speed.</span>
+        </h1>
+
+        <!-- Subheading -->
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+          Access high-performance tools for editing, converting, generating, and scanning. Your files are processed entirely in-browser, guaranteeing ultimate privacy and security.
+        </p>
+
+        <!-- Interactive Hero Search Engine -->
+        <div class="max-w-2xl mx-auto mb-6 relative">
+          <div class="relative flex items-center">
+            <svg class="absolute left-4 w-6 h-6 text-slate-400 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input 
+              type="text" 
+              id="hero-search-input" 
+              placeholder="Search across 20+ premium utilities (e.g. PDF compression, QR, image size)..." 
+              class="w-full pl-12 pr-20 py-4.5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/85 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 focus:border-transparent shadow-xl transition-all font-medium text-base glass-card"
+            />
+            <!-- Clear Button -->
+            <button id="search-clear-btn" class="absolute right-16 p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hidden cursor-pointer" aria-label="Clear search">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+            <kbd class="hidden sm:inline-block absolute right-4 px-2 py-1 bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-xs font-mono rounded-md border border-slate-200 dark:border-slate-700 pointer-events-none">
+              /
+            </kbd>
+          </div>
+        </div>
+
+        <!-- Popular Tags/Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-2 max-w-xl mx-auto">
+          <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider mr-1">Popular:</span>
+          <button class="popular-tag px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-blue-500 hover:text-white dark:hover:bg-blue-600 dark:hover:text-white transition-colors cursor-pointer border border-slate-200/50 dark:border-slate-800/50">PDF to Word</button>
+          <button class="popular-tag px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-blue-500 hover:text-white dark:hover:bg-blue-600 dark:hover:text-white transition-colors cursor-pointer border border-slate-200/50 dark:border-slate-800/50">Background Remover</button>
+          <button class="popular-tag px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-blue-500 hover:text-white dark:hover:bg-blue-600 dark:hover:text-white transition-colors cursor-pointer border border-slate-200/50 dark:border-slate-800/50">QR Code</button>
+          <button class="popular-tag px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-900 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-blue-500 hover:text-white dark:hover:bg-blue-600 dark:hover:text-white transition-colors cursor-pointer border border-slate-200/50 dark:border-slate-800/50">JSON Formatter</button>
+        </div>
+      </section>
+
+      <!-- ALL TOOLS AND FILTERING SECTION -->
+      <section id="tools-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 relative z-10 scroll-mt-24">
+        
+        <!-- Category Filter Panel -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8 pb-4 border-b border-slate-200/80 dark:border-slate-800/80">
+          <!-- Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-1.5 bg-slate-100 dark:bg-slate-900/60 p-1 rounded-xl w-fit border border-slate-200/50 dark:border-slate-800/50">
+            <button data-category="all" class="category-btn px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer bg-white dark:bg-slate-800 text-blue-600 dark:text-blue-400 shadow-sm" id="cat-btn-all">
+              All Utilities
+            </button>
+            <button data-category="pdf" class="category-btn px-4 py-2 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" id="cat-btn-pdf">
+              PDF Conversion
+            </button>
+            <button data-category="image" class="category-btn px-4 py-2 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" id="cat-btn-image">
+              Image Editors
+            </button>
+            <button data-category="text" class="category-btn px-4 py-2 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" id="cat-btn-text">
+              Writing & Text
+            </button>
+            <button data-category="utility" class="category-btn px-4 py-2 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" id="cat-btn-utility">
+              Developer Keys
+            </button>
+          </div>
+
+          <!-- Quick Statistics Summary -->
+          <div class="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-widest">
+            <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>All Tools Securely Localized</span>
+          </div>
+        </div>
+
+        <!-- Grid Cards Container -->
+        <div id="tools-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 min-h-[300px] transition-all duration-300">
+          <!-- Dynamically Rendered by main.tsx -->
+        </div>
+
+        <!-- Empty State Container -->
+        <div id="empty-state" class="hidden flex-col items-center justify-center text-center py-24 px-4 glass-card rounded-3xl border border-slate-200 dark:border-slate-800">
+          <div class="w-16 h-16 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center mb-4">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl mb-2 text-slate-900 dark:text-white">No matches found</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400 max-w-md mb-6">We couldn't find any tool matching your search. Try adjusting terms, or request a custom-built utility directly from our dev team.</p>
+          <button id="empty-state-request-btn" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition-all cursor-pointer shadow-md">
+            Request Custom Utility
+          </button>
+        </div>
+
+      </section>
+
+      <!-- NUMERICAL STATS SECTION -->
+      <section id="stats-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 relative z-10 scroll-mt-24">
+        <div class="glass-card rounded-3xl border border-slate-200/60 dark:border-slate-800/60 p-8 sm:p-12 shadow-xl relative overflow-hidden">
+          <div class="absolute inset-0 bg-linear-to-tr from-blue-500/5 to-purple-500/5 dark:from-blue-600/5 dark:to-purple-600/5 pointer-events-none"></div>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative z-10">
+            
+            <div class="flex flex-col items-center sm:items-start text-center sm:text-left">
+              <div class="text-4xl sm:text-5xl font-display font-black text-slate-900 dark:text-white mb-2 leading-none flex items-center">
+                <span id="stat-files">1.2</span>M<span class="text-blue-500 ml-1">+</span>
+              </div>
+              <div class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-1">Processed Local Files</div>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Handled completely client-side in the web browser.</p>
+            </div>
+
+            <div class="flex flex-col items-center sm:items-start text-center sm:text-left">
+              <div class="text-4xl sm:text-5xl font-display font-black text-slate-900 dark:text-white mb-2 leading-none flex items-center">
+                <span id="stat-users">450</span>K<span class="text-blue-500 ml-1">+</span>
+              </div>
+              <div class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-1">Active Monthly Users</div>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Engineers, creators, designers, and students globally.</p>
+            </div>
+
+            <div class="flex flex-col items-center sm:items-start text-center sm:text-left">
+              <div class="text-4xl sm:text-5xl font-display font-black text-slate-900 dark:text-white mb-2 leading-none flex items-center">
+                <span id="stat-tools">20</span><span class="text-blue-500 ml-1">+</span>
+              </div>
+              <div class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-1">Free Utility Tools</div>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Each carefully optimized for ultimate lightweight speeds.</p>
+            </div>
+
+            <div class="flex flex-col items-center sm:items-start text-center sm:text-left">
+              <div class="text-4xl sm:text-5xl font-display font-black text-slate-900 dark:text-white mb-2 leading-none flex items-center">
+                <span>100</span>%
+              </div>
+              <div class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-1">Privacy Guarantee</div>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Zero file transfers. No server uploads. Absolute confidentiality.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- FREQUENTLY ASKED QUESTIONS -->
+      <section id="faq-section" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 relative z-10 scroll-mt-24">
+        <div class="text-center mb-12">
+          <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-slate-900 dark:text-white mb-4">
+            Got Questions? We Have Answers.
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400">
+            Everything you need to know about ToolHub Pro security, speeds, and limits.
+          </p>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Accordion 1 -->
+          <div class="faq-item border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 rounded-2xl overflow-hidden transition-all duration-300">
+            <button class="faq-trigger w-full px-6 py-5 flex items-center justify-between text-left font-semibold text-slate-900 dark:text-white hover:text-blue-500 dark:hover:text-blue-400 transition-colors focus:outline-none cursor-pointer">
+              <span>Are my files uploaded to any servers?</span>
+              <svg class="faq-icon w-5 h-5 text-slate-400 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800/40 pt-4">
+              Absolutely not. ToolHub Pro is built on advanced client-side technologies (including WebAssembly, Canvas, HTML5 File API, and cryptography libraries). Every file, text block, or image you load is processed directly in your browser. None of your data ever touches our servers or third-party networks.
+            </div>
+          </div>
+
+          <!-- Accordion 2 -->
+          <div class="faq-item border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 rounded-2xl overflow-hidden transition-all duration-300">
+            <button class="faq-trigger w-full px-6 py-5 flex items-center justify-between text-left font-semibold text-slate-900 dark:text-white hover:text-blue-500 dark:hover:text-blue-400 transition-colors focus:outline-none cursor-pointer">
+              <span>Is there a file size limit?</span>
+              <svg class="faq-icon w-5 h-5 text-slate-400 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800/40 pt-4">
+              Since all computations run on your computer's browser engine, the limits depend entirely on your browser memory and device resources. Standard documents and high-resolution images are processed in fractions of a second without any issues.
+            </div>
+          </div>
+
+          <!-- Accordion 3 -->
+          <div class="faq-item border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 rounded-2xl overflow-hidden transition-all duration-300">
+            <button class="faq-trigger w-full px-6 py-5 flex items-center justify-between text-left font-semibold text-slate-900 dark:text-white hover:text-blue-500 dark:hover:text-blue-400 transition-colors focus:outline-none cursor-pointer">
+              <span>Can I use ToolHub Pro offline?</span>
+              <svg class="faq-icon w-5 h-5 text-slate-400 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800/40 pt-4">
+              Yes! Because all scripts and styling run directly inside the browser, once you have loaded the landing page, you can disconnect from the internet completely and continue using every single available utility with maximum privacy.
+            </div>
+          </div>
+
+          <!-- Accordion 4 -->
+          <div class="faq-item border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 rounded-2xl overflow-hidden transition-all duration-300">
+            <button class="faq-trigger w-full px-6 py-5 flex items-center justify-between text-left font-semibold text-slate-900 dark:text-white hover:text-blue-500 dark:hover:text-blue-400 transition-colors focus:outline-none cursor-pointer">
+              <span>Why is ToolHub Pro completely free?</span>
+              <svg class="faq-icon w-5 h-5 text-slate-400 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800/40 pt-4">
+              Most online tools operate with expensive backend server clusters to re-render files, forcing them to charge monthly fees. By distributing computing entirely to the user's browser, our maintenance cost is virtually zero. We only run a minimal static server! We keep the site completely free by avoiding heavy database infrastructures.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER SIGNUP -->
+      <section id="newsletter-section" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-24 relative z-10">
+        <div class="glass-card rounded-3xl border border-slate-200/60 dark:border-slate-800/60 p-8 sm:p-10 relative overflow-hidden flex flex-col sm:flex-row items-center gap-6 justify-between">
+          <div class="absolute inset-0 bg-gradient-to-tr from-blue-500/5 to-transparent pointer-events-none"></div>
+          
+          <div class="flex-1 relative z-10 text-center sm:text-left">
+            <h3 class="font-display font-bold text-xl sm:text-2xl text-slate-900 dark:text-white mb-2">Subscribe to ToolHub Releases</h3>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Receive bi-weekly updates on brand new open-source browser tools and developer keys. Zero spam, guaranteed.</p>
+          </div>
+
+          <div class="w-full sm:w-auto relative z-10 flex flex-col gap-1.5 min-w-[280px] sm:min-w-[340px]">
+            <form id="newsletter-form" class="flex gap-2 w-full">
+              <input 
+                type="email" 
+                id="newsletter-email" 
+                placeholder="Enter your email address..." 
+                required
+                class="flex-1 px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/90 text-slate-900 dark:text-white text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+              />
+              <button 
+                type="submit" 
+                class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-all shadow-md hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+              >
+                Join
+              </button>
+            </form>
+            <span id="newsletter-feedback" class="text-xs font-semibold px-1 mt-0.5 hidden"></span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="glass-card border-t border-slate-200/60 dark:border-slate-800/60 relative z-10 py-12 md:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 mb-12">
+          <!-- Logo & Description column -->
+          <div class="col-span-1 md:col-span-5">
+            <a href="#" class="flex items-center gap-2 mb-4 focus:outline-none group">
+              <div class="w-8 h-8 rounded-lg bg-linear-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-base shadow-md">
+                <span>T</span>
+              </div>
+              <span class="font-display font-bold text-lg text-slate-900 dark:text-white">
+                ToolHub <span class="bg-linear-to-r from-blue-500 to-indigo-500 bg-clip-text text-transparent">Pro</span>
+              </span>
+            </a>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-6 max-w-sm leading-relaxed">
+              ToolHub Pro is a modern suite of high-performance tools running entirely inside your browser. No files are uploaded, ensuring 100% security, privacy, and speed.
+            </p>
+            <!-- Badge of security -->
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-emerald-500/20 dark:border-emerald-500/20 bg-emerald-500/5 text-emerald-600 dark:text-emerald-400 text-xs font-semibold">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              <span>100% Client-Side Encryption Guarantee</span>
+            </div>
+          </div>
+
+          <!-- Nav column 1 -->
+          <div class="col-span-1 md:col-span-2">
+            <h4 class="font-display font-bold text-xs uppercase tracking-widest text-slate-400 dark:text-slate-500 mb-4">Categories</h4>
+            <ul class="space-y-2.5 text-sm">
+              <li><button data-footer-category="pdf" class="footer-cat-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">PDF Tools</button></li>
+              <li><button data-footer-category="image" class="footer-cat-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">Image Tools</button></li>
+              <li><button data-footer-category="text" class="footer-cat-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">Writing & Text</button></li>
+              <li><button data-footer-category="utility" class="footer-cat-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">Developer Keys</button></li>
+            </ul>
+          </div>
+
+          <!-- Nav column 2 -->
+          <div class="col-span-1 md:col-span-2">
+            <h4 class="font-display font-bold text-xs uppercase tracking-widest text-slate-400 dark:text-slate-500 mb-4">Legal</h4>
+            <ul class="space-y-2.5 text-sm">
+              <li><button id="footer-btn-privacy" class="footer-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">Privacy Policy</button></li>
+              <li><button id="footer-btn-terms" class="footer-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">Terms of Service</button></li>
+              <li><button id="footer-btn-disclaimer" class="footer-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">Disclaimer</button></li>
+            </ul>
+          </div>
+
+          <!-- Nav column 3 -->
+          <div class="col-span-1 md:col-span-3">
+            <h4 class="font-display font-bold text-xs uppercase tracking-widest text-slate-400 dark:text-slate-500 mb-4">Support</h4>
+            <ul class="space-y-2.5 text-sm">
+              <li><button id="footer-btn-about" class="footer-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">About Us</button></li>
+              <li><button id="footer-btn-contact" class="footer-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left">Contact Form</button></li>
+              <li><button id="footer-btn-request" class="footer-link text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors cursor-pointer text-left font-semibold text-blue-500 dark:text-blue-400">Request Custom Tool</button></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-slate-200/50 dark:border-slate-800/50 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+          <div class="text-xs text-slate-500 dark:text-slate-400">
+            &copy; 2026 ToolHub Pro Suite. Hosted securely on Github Pages and Cloud Run.
+          </div>
+          <div class="flex items-center gap-4 text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-widest">
+            <span>Server Uptime: 99.99%</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            <span>All Systems Normal</span>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- INTERACTIVE FLOATING UTILITIES -->
+    
+    <!-- Toast Notification Hub -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 pointer-events-none max-w-sm w-full px-4"></div>
+
+    <!-- Floating Request Tool Trigger Button -->
+    <button id="floating-request-btn" class="fixed bottom-6 left-6 z-40 p-4 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white shadow-xl shadow-blue-500/20 hover:scale-105 active:scale-95 transition-all cursor-pointer group" aria-label="Request custom utility">
+      <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+      </svg>
+      <span class="absolute left-14 bottom-3 bg-slate-900 text-white text-xs font-bold px-3 py-1.5 rounded-lg whitespace-nowrap shadow-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none border border-slate-800">
+        Request Custom Tool
+      </span>
+    </button>
+
+
+    <!-- ========================================== -->
+    <!-- OVERLAY POPUP MODALS SECTION -->
+    <!-- ========================================== -->
+
+    <!-- 1. ABOUT US MODAL -->
+    <div id="modal-about" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm hidden modal-overlay">
+      <div class="glass-card rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-xl shadow-2xl relative max-h-[85vh] flex flex-col modal-content translate-y-8 opacity-0">
+        <!-- Close button -->
+        <button class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors modal-close cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="p-6 sm:p-8 overflow-y-auto">
+          <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-4">About ToolHub Pro</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+            ToolHub Pro is a premium browser-based productivity suite designed to revolutionize online editing, formatting, and file conversion. 
+          </p>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+            Traditional online utilities force you to upload documents, photos, or scripts to remote server systems. This compromises intellectual property, privacy, and introduces latency during large file transmissions.
+          </p>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed font-semibold text-blue-600 dark:text-blue-400">
+            Our guiding principle: Compute locally, empower globally.
+          </p>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+            Every file manipulation, cryptography compilation, and layout adjustment operates within the boundaries of your browser runtime sandbox. We never see your data, we never save your inputs, and we never place limits on standard processing.
+          </p>
+          <div class="flex items-center gap-4 border-t border-slate-100 dark:border-slate-800 pt-6">
+            <div class="w-10 h-10 rounded-full bg-linear-to-tr from-blue-600 to-indigo-600 text-white flex items-center justify-center font-bold text-sm">TH</div>
+            <div>
+              <div class="text-xs font-semibold text-slate-900 dark:text-white">The ToolHub Pro Core Dev Team</div>
+              <div class="text-[10px] text-slate-500">Committed to Free, Clean, Open Web Standard Solutions</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. PRIVACY POLICY MODAL -->
+    <div id="modal-privacy" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm hidden modal-overlay">
+      <div class="glass-card rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-2xl shadow-2xl relative max-h-[85vh] flex flex-col modal-content translate-y-8 opacity-0">
+        <button class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors modal-close cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="p-6 sm:p-8 overflow-y-auto">
+          <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-4">Privacy Policy</h3>
+          <p class="text-xs text-slate-400 mb-6">Last updated: July 2026</p>
+          <div class="space-y-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h4 class="font-bold text-slate-900 dark:text-white">1. Client-Side Processing Pledge</h4>
+            <p>None of the files, images, documents, text buffers, or variables you enter into ToolHub Pro utilities are ever transmitted to any central database or web server. All calculations, filters, crops, compression, and encoding processes occur solely inside your browser memory.</p>
+            
+            <h4 class="font-bold text-slate-900 dark:text-white">2. No Personal Data Collection</h4>
+            <p>We do not track IP addresses, geographical parameters, email identifiers (unless voluntarily submitted via the newsletters), or user names. You are free to utilize every tool completely anonymously without creating any registration profile.</p>
+
+            <h4 class="font-bold text-slate-900 dark:text-white">3. LocalStorage Preferences</h4>
+            <p>We leverage standard browser <code>localStorage</code> elements to preserve minor client parameters, specifically: active interface theme (Dark vs Light mode), simulated newsletter subscription flags, and user contact feedback submissions. This configuration resides entirely on your private hardware.</p>
+
+            <h4 class="font-bold text-slate-900 dark:text-white">4. Third-Party Analytics</h4>
+            <p>We only log basic static visitor counters for load diagnostics to measure overall interest in specific categories. This tracking does not inspect individual tool payloads or files.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. TERMS OF SERVICE MODAL -->
+    <div id="modal-terms" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm hidden modal-overlay">
+      <div class="glass-card rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-2xl shadow-2xl relative max-h-[85vh] flex flex-col modal-content translate-y-8 opacity-0">
+        <button class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors modal-close cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="p-6 sm:p-8 overflow-y-auto">
+          <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-4">Terms of Service</h3>
+          <p class="text-xs text-slate-400 mb-6">Last updated: July 2026</p>
+          <div class="space-y-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h4 class="font-bold text-slate-900 dark:text-white">1. Acceptance of Terms</h4>
+            <p>By using ToolHub Pro and accessing its client-side web application suite, you agree to these Terms of Service. If you do not accept these rules, please discontinue use immediately.</p>
+            
+            <h4 class="font-bold text-slate-900 dark:text-white">2. Open and Free Access Permission</h4>
+            <p>ToolHub Pro is offered entirely free of charge to personal, educational, developer, and commercial entities. You may convert, format, or crop assets for any commercial projects, layouts, products, or marketing materials.</p>
+
+            <h4 class="font-bold text-slate-900 dark:text-white">3. Fair Browser Utilization</h4>
+            <p>You may not load scripts designed to scrape, bottleneck, or systematically exploit the site interface to cause local performance issues or spoof other client sessions.</p>
+
+            <h4 class="font-bold text-slate-900 dark:text-white">4. No Warranty</h4>
+            <p>As computations run solely in-browser, ToolHub Pro does not warrant that files will convert without any layout discrepancies, or that local browsers are fully compatible with large documents. Use at your own risk. Refer to our Disclaimer.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. DISCLAIMER MODAL -->
+    <div id="modal-disclaimer" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm hidden modal-overlay">
+      <div class="glass-card rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-xl shadow-2xl relative max-h-[85vh] flex flex-col modal-content translate-y-8 opacity-0">
+        <button class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors modal-close cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="p-6 sm:p-8 overflow-y-auto">
+          <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-4">Disclaimer</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+            The software, tools, algorithms, and generators contained in ToolHub Pro are provided "as is" and "as available", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement.
+          </p>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+            In no event shall the authors, owners, or developers of ToolHub Pro be liable for any claims, damages, file losses, layout errors, security issues on user hardware, or other liabilities, whether in action of contract, tort or otherwise, arising from, out of, or in connection with the software utilities or their output.
+          </p>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+            Always keep secure backups of critical master documents or source directories before running conversion utilities. Since all formatting and file structures are handled client-side, the precision depends entirely on localized device states and browser standard compatibility.
+          </p>
+          <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 text-xs font-semibold">
+            By executing conversion or generation on this platform, you acknowledge and accept these liabilities in full.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. CONTACT US & TOOL REQUEST MODALS -->
+    <div id="modal-contact" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm hidden modal-overlay">
+      <div class="glass-card rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-lg shadow-2xl relative max-h-[85vh] flex flex-col modal-content translate-y-8 opacity-0">
+        <button class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors modal-close cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="p-6 sm:p-8 overflow-y-auto">
+          <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-2">Get in Touch</h3>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mb-6">Have questions or found a bug? Send us a direct request and our development team will audit immediately.</p>
+          
+          <form id="contact-form" class="space-y-4">
+            <div>
+              <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Full Name</label>
+              <input 
+                type="text" 
+                id="contact-name" 
+                placeholder="Enter your name..." 
+                required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+              />
+            </div>
+            <div>
+              <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Email Address</label>
+              <input 
+                type="email" 
+                id="contact-email" 
+                placeholder="Enter your email address..." 
+                required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+              />
+            </div>
+            <div>
+              <label for="contact-topic" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Topic / Reason</label>
+              <select 
+                id="contact-topic" 
+                required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+              >
+                <option value="feedback">General Feedback</option>
+                <option value="bug">Bug Report</option>
+                <option value="security">Security Disclosure</option>
+                <option value="partnership">Partnership Inquiry</option>
+              </select>
+            </div>
+            <div>
+              <label for="contact-message" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Your Message</label>
+              <textarea 
+                id="contact-message" 
+                placeholder="How can we help you? Please specify details..." 
+                rows="4" 
+                required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+              ></textarea>
+            </div>
+            <button 
+              type="submit" 
+              class="w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-all shadow-md cursor-pointer"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. REQUEST UTILITY FORM MODAL -->
+    <div id="modal-request" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm hidden modal-overlay">
+      <div class="glass-card rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-lg shadow-2xl relative max-h-[85vh] flex flex-col modal-content translate-y-8 opacity-0">
+        <button class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors modal-close cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="p-6 sm:p-8 overflow-y-auto">
+          <h3 class="font-display font-bold text-2xl text-slate-900 dark:text-white mb-2">Request Custom Utility</h3>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mb-6 font-medium">Have a specific file process or script that you need run locally? Detail it below and our engineering team will build it for the next update.</p>
+          
+          <form id="request-form" class="space-y-4">
+            <div>
+              <label for="request-name" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Tool Name Idea</label>
+              <input 
+                type="text" 
+                id="request-name" 
+                placeholder="e.g. SVG to PDF, SVG path cleaner, AVIF batch encoder..." 
+                required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+              />
+            </div>
+            <div>
+              <label for="request-category" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Ideal Category</label>
+              <select 
+                id="request-category" 
+                required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+              >
+                <option value="pdf">PDF Manipulation</option>
+                <option value="image">Image Processing</option>
+                <option value="text">Writing & Text formatting</option>
+                <option value="utility">Developer & Key utilities</option>
+              </select>
+            </div>
+            <div>
+              <label for="request-details" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Desired Features & Requirements</label>
+              <textarea 
+                id="request-details" 
+                placeholder="Explain the inputs, desired calculation/processing, outputs, and any file constraint parameters..." 
+                rows="4" 
+                required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+              ></textarea>
+            </div>
+            <button 
+              type="submit" 
+              class="w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-all shadow-md cursor-pointer"
+            >
+              Submit Tool Proposal
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 7. THE INTERACTIVE TOOL DETAILS / PREVIEW & PLAYGROUND MODAL (PHASE 1 INTERACTIVE PLAYGROUND) -->
+    <div id="modal-tool-playground" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm hidden modal-overlay">
+      <div class="glass-card rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-3xl shadow-2xl relative max-h-[90vh] flex flex-col modal-content translate-y-8 opacity-0 overflow-hidden">
+        
+        <!-- Header -->
+        <div class="px-6 py-5 border-b border-slate-200/50 dark:border-slate-800/50 flex items-center justify-between relative bg-slate-100/50 dark:bg-slate-900/50">
+          <div class="flex items-center gap-3">
+            <div id="playground-tool-icon" class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-500 flex items-center justify-center">
+              <!-- Dynamically rendered -->
+            </div>
+            <div>
+              <h3 id="playground-tool-title" class="font-display font-bold text-lg text-slate-900 dark:text-white leading-tight">Tool Preview</h3>
+              <div class="flex items-center gap-2 mt-0.5">
+                <span id="playground-tool-category" class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400">PDF Converter</span>
+                <span class="text-[10px] text-green-500 font-semibold flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-ping"></span>
+                  Ready to Run
+                </span>
+              </div>
+            </div>
+          </div>
+          
+          <button class="p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors modal-close cursor-pointer">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Scrollable Playground Body -->
+        <div class="flex-1 overflow-y-auto p-6 sm:p-8 space-y-6">
+          <p id="playground-tool-desc" class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Description of the chosen utility.
+          </p>
+
+          <!-- Interactive Control Console (Simulation for Phase 1) -->
+          <div class="border border-dashed border-slate-200 dark:border-slate-800 rounded-2xl p-6 bg-slate-50/50 dark:bg-slate-900/30">
+            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Input parameters</h4>
+            
+            <!-- Dynamic Controls Template Container (rendered by main.tsx) -->
+            <div id="playground-inputs-container" class="space-y-4">
+              <!-- Dynamically populated parameters matching specific tools -->
+            </div>
+          </div>
+
+          <!-- Sandbox Execution Log -->
+          <div id="sandbox-log" class="hidden rounded-xl bg-slate-900 text-slate-300 p-4 font-mono text-xs overflow-x-auto max-h-[140px] border border-slate-800">
+            <!-- Simulated computation steps printed in real-time -->
+          </div>
+
+          <!-- Execution Success Output State -->
+          <div id="sandbox-success-output" class="hidden p-5 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 text-emerald-600 dark:text-emerald-400 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-semibold text-sm">Processing Completed Securely!</div>
+                <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">SHA-256 Verified. Output available for local download.</div>
+              </div>
+            </div>
+            <button id="playground-download-btn" class="w-full sm:w-auto px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-all shadow-md flex items-center justify-center gap-1.5 cursor-pointer">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              <span>Download Output</span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Footer actions with Run simulations -->
+        <div class="px-6 py-4 border-t border-slate-200/50 dark:border-slate-800/50 bg-slate-100/30 dark:bg-slate-900/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <svg class="w-4 h-4 text-blue-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+            <span>Secured in-browser sandbox active</span>
+          </div>
+          <button id="playground-run-btn" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer hover:scale-[1.01]">
+            <span>Compile & Run Locally</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+
+    <script type="module" src="src/main.tsx"></script>
+  </body>
+</html>

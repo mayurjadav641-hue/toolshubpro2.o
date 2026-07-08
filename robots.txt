@@ -1,0 +1,8 @@
+# ToolHub Pro - Robots.txt
+# All crawlers are welcome to index our premium offline browser-based utility suite
+
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://imback4944.github.io/toolhub-pro/sitemap.xml

@@ -1,0 +1,71 @@
+/* Image Studio Pro - Premium CSS Stylings */
+
+/* Custom premium scrollbars for terminal logging */
+#loader-terminal-logs::-webkit-scrollbar {
+  width: 5px;
+}
+
+#loader-terminal-logs::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dark #loader-terminal-logs::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+#loader-terminal-logs::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 999px;
+}
+
+/* Glassmorphism card styles */
+.glass-card {
+  backdrop-filter: blur(14px) saturate(190%);
+  -webkit-backdrop-filter: blur(14px) saturate(190%);
+}
+
+.dark .glass-card {
+  background-color: rgba(10, 15, 30, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Accent crop ratio highlights */
+.crop-ratio-btn.active {
+  border-color: #3b82f6 !important;
+  background-color: rgba(59, 130, 246, 0.1) !important;
+  color: #3b82f6 !important;
+}
+
+/* Drag & Drop over states */
+.drag-over-dropzone {
+  border-color: #3b82f6 !important;
+  background-color: rgba(59, 130, 246, 0.08) !important;
+  transform: scale(1.02);
+}
+
+/* Smooth selection transformations */
+.tool-tab-btn {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Glowing border animations for compiling loops */
+@keyframes compilePulseGlow {
+  0%, 100% {
+    border-color: rgba(59, 130, 246, 0.3);
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.05);
+  }
+  50% {
+    border-color: rgba(59, 130, 246, 0.7);
+    box-shadow: 0 4px 28px rgba(59, 130, 246, 0.18);
+  }
+}
+
+.compiling-active {
+  animation: compilePulseGlow 1.8s infinite ease-in-out;
+}
